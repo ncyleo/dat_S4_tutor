@@ -1,6 +1,6 @@
 # 中四設計與應用科技科自學 · 三欄
 
-離線 HTML 自學：左課程目錄｜中教學＋練習｜右「定義 · 範例 · 引導提示」。課文版本 8（`lessons.json`），頁面快取參數 `?v=20261025m`。
+離線 HTML 自學：左課程目錄｜中教學＋練習｜右「定義 · 範例 · 引導提示」。課文版本 12（`lessons.json`），頁面快取參數 `?v=20261201a`。
 
 ## 本地開啟
 
@@ -17,3 +17,5 @@ Leo 需自行開啟：**Settings → Pages → Deploy from a branch**，分支�
 - `index.html` / `app.js` — 三欄介面
 - `lessons.json` / `lessons-data.js` — 課文與練習（請一併更新）
 - `assets/` — SVG 示意與快龍 PNG
+- `assets/mech-motion/` — 機械運動同自動機械 Canvas（相對路徑，可獨立開 `index.html`；課文用 `?embed=` 嵌入）
+- `assets/linkages/` — 6.3b–6.3d 連桿動畫

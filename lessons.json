@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "titleZh": "中四設計與應用科技科自學 · 三欄（DAT）",
   "uiNoteZh": "校本改寫 · SVG＋快龍卡通。含機械結構／元件、實體結構、S1 設計重點、電子控制。",
   "chapters": [
@@ -72,7 +72,7 @@
       "title": "中四設計與應用科技科學習地圖",
       "pill": "總覽",
       "live": true,
-      "teach": "<p>呢個係 DAT <strong>中四設計與應用科技科</strong>離線三欄自學：左目錄、中教學＋練習、右「定義 · 範例 · 提示」。</p>\n<div class=\"tip\"><strong>已上線：</strong>第 1–3 章 S1 設計（原理／過程／考量）· 第 4–10 章（人因／IPO／機械／元件／物料／實體結構／電子）。</div>\n<p><strong>設計線</strong>（第 1–3 章）：</p>\n<ul>\n  <li>第 1 章：點線面體、構成、組織原理、顏色、空間</li>\n  <li>第 2 章：設計過程、思考、隊工角色</li>\n  <li>第 3 章：摘要規格、解難、標準、演示同模型</li>\n</ul>\n<p><strong>系統線</strong>（第 5 章）：IPO、黑箱、開閉環。</p>\n<p><strong>機械線</strong>（第 6–7 章）：運動／機構（連桿動畫喺 6.3b–6.3d）→ 元件（緊固、啤令、KD）→ 單車綜合；第 9 章先入實體結構同力平衡概念。</p>\n<p><strong>人因／物料</strong>：第 4 章人因；第 8 章物料。</p>\n<p>建議路線：設計眼／項目流程 → 第 1–3 章；人因 → 第 4 章；系統 IPO → 第 5 章；機械／結構 → 第 6–7、9 章；物料 → 第 8 章；電子 → 第 10 章。</p>\n<p><strong>教師入口：</strong>學·教·評示範 → <span class=\"kw\">5.7</span>（<code>c3-lta-demo</code>）。</p>\n<p class=\"muted\">課文校本自寫（學校改寫）。示意為自畫 SVG／快龍卡通（無嵌入教材掃描原圖）。標「延展」為加深小點。</p>",
+      "teach": "<p>呢個係 DAT <strong>中四設計與應用科技科</strong>離線三欄自學：左目錄、中教學＋練習、右「定義 · 範例 · 提示」。</p>\n<div class=\"tip\"><strong>已上線：</strong>第 1–3 章 S1 設計（原理／過程／考量）· 第 4–10 章（人因／IPO／機械／元件／物料／實體結構／電子）。</div>\n<p><strong>設計線</strong>（第 1–3 章）：</p>\n<ul>\n  <li>第 1 章：點線面體、構成、組織原理、顏色、空間</li>\n  <li>第 2 章：設計過程、思考、隊工角色</li>\n  <li>第 3 章：摘要規格、解難、標準、演示同模型</li>\n</ul>\n<p><strong>系統線</strong>（第 5 章）：IPO、黑箱、開閉環。</p>\n<p><strong>機械線</strong>（第 6–7 章）：運動／機構（連桿動畫喺 6.3b–6.3d；機械三部分 6.1b、六個簡單機械 6.2b、運動試玩同自動機械 6.7–6.7d）→ 元件（緊固、啤令、KD）→ 單車綜合；第 9 章先入實體結構同力平衡概念。</p>\n<p><strong>人因／物料</strong>：第 4 章人因；第 8 章物料。</p>\n<p>建議路線：設計眼／項目流程 → 第 1–3 章；人因 → 第 4 章；系統 IPO → 第 5 章；機械／結構 → 第 6–7、9 章；物料 → 第 8 章；電子 → 第 10 章。</p>\n<p><strong>教師入口：</strong>學·教·評示範 → <span class=\"kw\">5.7</span>（<code>c3-lta-demo</code>）。</p>\n<p class=\"muted\">課文校本自寫（學校改寫）。示意為自畫 SVG／快龍卡通（無嵌入教材掃描原圖）。標「延展」為加深小點。</p>",
       "practice": null,
       "support": {
         "definition": "左欄揀課；中欄短講＋練習；右欄定義／範例／逐步解鎖引導提示。",
@@ -1619,6 +1619,66 @@
       }
     },
     {
+      "id": "c4-machine-parts",
+      "chapter": 6,
+      "nav": "6.1b 機械三部分",
+      "title": "受能、傳能、作功",
+      "pill": "基礎",
+      "live": true,
+      "teach": "<p>一部機械可以跟住能量點走，分成三部分：</p>\n<ol>\n  <li><strong>受能</strong>：接受能量。例如馬達、引擎、電池。</li>\n  <li><strong>傳能</strong>：轉換或者傳遞。例如齒輪、皮帶、連桿、滑輪。</li>\n  <li><strong>作功</strong>：產生效果。例如刀具、輪子、機械手臂、電梯廂。</li>\n</ol>\n<p>6.1 係控制／傳動／運動變換；呢課睇能量由邊入、中間點轉、最後做咩功。兩種分法可以一齊用。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=parts&amp;v=20261201a\" title=\"機械三部分：受能、傳能、作功\" loading=\"lazy\"></iframe>\n<div class=\"koujue\">口訣：受能 → 傳能 → 作功。電梯：馬達 → 齒輪／鋼纜／滑輪 → 廂體升降。</div>",
+      "practice": {
+        "type": "bank",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "電梯廂體沿導軌升降，喺「受能 → 傳能 → 作功」入面主要屬？",
+            "choices": [
+              "受能",
+              "傳能",
+              "作功",
+              "只係選顏色"
+            ],
+            "answer": 2,
+            "explain": "廂體係產生升降效果嘅部分，屬作功。馬達屬受能，齒輪／鋼纜／滑輪屬傳能。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "齒輪、皮帶、滑輪喺機械三部分入面，多數屬？",
+            "choices": [
+              "受能",
+              "傳能",
+              "作功",
+              "只屬物料分類"
+            ],
+            "answer": 1,
+            "explain": "佢哋負責轉換或者傳遞能量，屬傳能。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "馬達、電池主要係機械邊一部分？",
+            "choices": [
+              "受能",
+              "作功",
+              "只係搖擺",
+              "只係楔"
+            ],
+            "answer": 0,
+            "explain": "馬達、電池係接受能量嘅部分，屬受能。"
+          }
+        ]
+      },
+      "support": {
+        "definition": "機械三部分：受能（接受能量）、傳能（轉換／傳遞）、作功（產生效果）。",
+        "example": "電梯：馬達受能 → 齒輪／鋼纜／滑輪傳能 → 廂體作功。",
+        "tip": "先問能量由邊入，中間邊件轉，最後邊件做功。",
+        "guidedHints": [
+          "馬達、電池係接受能量，定係最後做出效果？",
+          "齒輪、皮帶、滑輪係傳過去，定係自己做功？",
+          "電梯廂體升降，係邊一部分？"
+        ]
+      }
+    },
+    {
       "id": "c4-lever",
       "chapter": 6,
       "nav": "6.2 槓桿三類",
@@ -1648,6 +1708,78 @@
           "對照三類。"
         ],
         "fig": "assets/kuailong_lever_classes.png"
+      }
+    },
+    {
+      "id": "c4-simple-machines",
+      "chapter": 6,
+      "nav": "6.2b 六個簡單機械",
+      "title": "槓桿、滑輪、輪軸、斜面、楔、螺旋",
+      "pill": "機構",
+      "live": true,
+      "teach": "<p>六個簡單機械：<strong>槓桿</strong>、<strong>滑輪</strong>、<strong>輪與輪軸</strong>、<strong>斜面</strong>、<strong>楔</strong>、<strong>螺旋</strong>。下面逐個試：點郁、力點變。槓桿三類（支點／負載／施力在中間）見 <strong>6.2</strong>；滑輪同螺旋嘅課文見 <strong>6.5</strong>。</p>\n<p><strong>槓桿</strong>：支點、施力點、阻力點。可以放大力量或者改變方向。動畫係支點在中間嘅示意（撬棍、翹翹板、剪刀、鉗）。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=sm-lever&amp;v=20261201a\" title=\"槓桿\" loading=\"lazy\"></iframe>\n<p><strong>滑輪</strong>：改變力嘅方向；多輪組合可以減少所需拉力。輪旋轉，繩／纜沿直線出入。例：吊桶、起重機、升降機鋼纜。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=sm-pulley&amp;v=20261201a\" title=\"滑輪\" loading=\"lazy\"></iframe>\n<p><strong>輪與輪軸</strong>：大輪同軸一齊轉，角速度相同，用來減摩擦、改變力矩。例：門把、方向盤、車輪。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=sm-wheel&amp;v=20261201a\" title=\"輪與輪軸\" loading=\"lazy\"></iframe>\n<p><strong>斜面</strong>：用傾斜表面減少提起物體所需嘅力（省力，但路程較長）。物體沿斜面直線上下。例：坡道、輪椅斜坡、搬運板。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=sm-plane&amp;v=20261201a\" title=\"斜面\" loading=\"lazy\"></iframe>\n<p><strong>楔</strong>：把力分散，用來切割或者分開。楔體沿直線推入，兩側受分力。例：斧頭、刀片、鑿子、門擋。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=sm-wedge&amp;v=20261201a\" title=\"楔\" loading=\"lazy\"></iframe>\n<p><strong>螺旋</strong>：斜面繞軸成螺旋。旋轉變成沿軸直線前進，並可以固定。轉一圈，前進一個螺距。例：螺絲釘、瓶蓋、螺旋鑽、千斤頂。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=sm-screw&amp;v=20261201a\" title=\"螺旋\" loading=\"lazy\"></iframe>",
+      "practice": {
+        "type": "bank",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "斜面主要幫到咩？",
+            "choices": [
+              "用傾斜表面減少提起物體所需嘅力",
+              "令兩個齒輪一定反向",
+              "把搖擺變成棘輪單向",
+              "只係改變顏色"
+            ],
+            "answer": 0,
+            "explain": "斜面係省力費時：力可以細啲，但要行長啲斜面。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "螺旋點樣轉換運動？",
+            "choices": [
+              "旋轉轉成沿軸直線前進",
+              "只係左右搖擺、唔前進",
+              "兩個滑塊一定垂直",
+              "只得直線、完全唔轉"
+            ],
+            "answer": 0,
+            "explain": "轉一圈，沿軸前進一個螺距。螺絲釘、千斤頂都係呢個概念。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "楔向下打入，兩側通常會？",
+            "choices": [
+              "被分開",
+              "一齊轉成齒輪",
+              "變成滑輪",
+              "停住完全冇分力"
+            ],
+            "answer": 0,
+            "explain": "楔把力分散到兩側，用來切開或者分開物體。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "輪與輪軸轉動時，輪同軸嘅角速度？",
+            "choices": [
+              "相同，一齊轉",
+              "一定相反",
+              "軸停住、只有輪轉",
+              "輪只係直線滑、唔轉"
+            ],
+            "answer": 0,
+            "explain": "輪同軸連埋一齊，角速度相同。門把、方向盤、車輪都係例子。"
+          }
+        ]
+      },
+      "support": {
+        "definition": "六個簡單機械：槓桿、滑輪、輪與輪軸、斜面、楔、螺旋。",
+        "example": "撬棍係槓桿；吊桶係滑輪；坡道係斜面；螺絲釘係螺旋。",
+        "tip": "先問：放大力量、改變方向，定係把旋轉變成直線？槓桿三類返 6.2。",
+        "guidedHints": [
+          "斜面係省力定係要更大嘅力垂直提起？",
+          "螺旋轉一圈，沿軸有冇前進？",
+          "楔打入去，兩側係夾埋定係分開？"
+        ]
       }
     },
     {
@@ -2305,7 +2437,7 @@
       "title": "直線／旋轉／往復同轉換",
       "pill": "運動",
       "live": true,
-      "teach": "<p>四類常說運動：</p>\n<ul>\n  <li><strong>直線</strong>：沿直線移動</li>\n  <li><strong>往復</strong>：前後來回直線</li>\n  <li><strong>旋轉</strong>：繞軸轉</li>\n  <li><strong>搖擺</strong>：繞定點弧線來回（鞦韆概念）</li>\n</ul>\n<figure class=\"fig\"><img src=\"assets/kuailong_motion_types.png\" alt=\"運動類型（校本卡通）\" onerror=\"this.onerror=null;this.src='assets/c4_motion.svg'\"></figure>\n<p>轉換例：凸輪（轉→往復）、齒條齒輪（轉↔直線）、滑塊曲柄（轉↔往復）。</p>\n<p>滑塊曲柄幾種倒置點郁，見 <strong>6.3c</strong>。</p>",
+      "teach": "<p>四類常說運動：</p>\n<ul>\n  <li><strong>直線</strong>：沿直線移動</li>\n  <li><strong>往復</strong>：前後來回直線</li>\n  <li><strong>旋轉</strong>：繞軸轉</li>\n  <li><strong>搖擺</strong>：繞定點弧線來回（鞦韆概念）</li>\n</ul>\n<figure class=\"fig\"><img src=\"assets/kuailong_motion_types.png\" alt=\"運動類型（校本卡通）\" onerror=\"this.onerror=null;this.src='assets/c4_motion.svg'\"></figure>\n<p>下面四段可以暫停、重播、調慢速，逐種睇清楚點郁、方向點變。旋轉可以切換順時針或者逆時針。</p>\n<figure class=\"fig\"><img src=\"assets/mech-motion/assets/kuailong_mm_four_motions.png\" alt=\"四種基本運動對照（快龍）\"></figure>\n<p><strong>直線運動</strong>：沿一條直線移動，方向固定，示範可以重置再行。生活例：汽車沿筆直公路、升降機沿導軌垂直行。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=m-linear&amp;v=20261201a\" title=\"直線運動\" loading=\"lazy\"></iframe>\n<p><strong>往復運動</strong>：沿直線來回重複。方向週期改變。生活例：縫紉機針、引擎活塞。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=m-recip&amp;v=20261201a\" title=\"往復運動\" loading=\"lazy\"></iframe>\n<p><strong>旋轉運動</strong>：繞固定軸連續轉動，可以切換順時針（CW）或者逆時針（CCW）。生活例：風扇葉、齒輪、車轆。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=m-rotary&amp;v=20261201a\" title=\"旋轉運動\" loading=\"lazy\"></iframe>\n<p><strong>搖擺運動</strong>：繞固定點在有限位角內來回擺（弧線）。生活例：鐘擺、雨刷。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=m-osc&amp;v=20261201a\" title=\"搖擺運動\" loading=\"lazy\"></iframe>\n<p>轉換例：凸輪（轉→往復）、齒條齒輪（轉↔直線）、滑塊曲柄（轉↔往復）。</p>\n<p>滑塊曲柄幾種倒置點郁，見 <strong>6.3c</strong>。輸入經過中間結構先到輸出，見 <strong>6.7b</strong>。自動機械四個基礎動作見 <strong>6.7c</strong>。認類型小測見 <strong>6.7d</strong>。</p>",
       "practice": {
         "type": "match",
         "prompt": "配對機構與較典型轉換：",
@@ -2340,6 +2472,234 @@
           "凸輪經典轉換？",
           "兩齒輪輸出係？",
           "齒條加咗直線。"
+        ]
+      }
+    },
+    {
+      "id": "c4-mid-struct",
+      "chapter": 6,
+      "nav": "6.7b 中間結構",
+      "title": "輸入 → 中間結構 → 輸出",
+      "pill": "複合",
+      "live": true,
+      "teach": "<p>複合機構要分三層：<strong>輸入</strong>、<strong>中間結構</strong>、<strong>輸出</strong>。同一種旋轉輸入，中間結構唔同，輸出可以係直線、往復，或者另一條軸嘅旋轉。凸輪類型見 <strong>6.3</strong>；滑塊曲柄四種倒置見 <strong>6.3c</strong>。</p>\n<p><strong>滑輪系統</strong>：輸入係拉繩／轉輪（輪旋轉），中間係滑輪＋繩／纜，輸出係鉤／負載直線升降。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=c-pulley&amp;v=20261201a\" title=\"滑輪系統\" loading=\"lazy\"></iframe>\n<p><strong>凸輪＋隨動件</strong>：凸輪連續旋轉，輪廓推隨動件，輸出係直線升降（往復）。轉一圈，隨動件跟輪廓升一次再落。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=c-cam&amp;v=20261201a\" title=\"凸輪與隨動件\" loading=\"lazy\"></iframe>\n<figure class=\"fig\"><img src=\"assets/mech-motion/assets/kuailong_mm_cam_follower.png\" alt=\"凸輪＋隨動件示意（快龍）\"></figure>\n<p><strong>曲柄滑塊</strong>：曲柄旋轉，連桿連接曲柄同滑塊，滑塊沿導軌往復。引擎常見：曲柄轉，活塞來回。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=c-crank&amp;v=20261201a\" title=\"曲柄滑塊\" loading=\"lazy\"></iframe>\n<p><strong>傘齒輪</strong>：一軸旋轉，錐形齒輪嚙合（約 90°），另一軸旋轉，轉軸方向改變。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=c-bevel&amp;v=20261201a\" title=\"傘齒輪\" loading=\"lazy\"></iframe>\n<figure class=\"fig\"><img src=\"assets/mech-motion/assets/kuailong_mm_bevel.png\" alt=\"傘齒輪示意（快龍）\"></figure>\n<p><strong>蝸桿／渦輪</strong>：蝸桿（螺紋軸）旋轉，嚙合渦輪，輸出係慢速旋轉，亦常可自鎖。軸向亦會改變。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=c-worm&amp;v=20261201a\" title=\"蝸桿與渦輪\" loading=\"lazy\"></iframe>\n<figure class=\"fig\"><img src=\"assets/mech-motion/assets/kuailong_mm_worm.png\" alt=\"蝸桿／渦輪示意（快龍）\"></figure>",
+      "practice": {
+        "type": "bank",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "凸輪連續轉，隨動件嘅輸出運動主要係？",
+            "choices": [
+              "往復／升降",
+              "純旋轉、完全唔上下",
+              "只改力方向但隨動件唔郁",
+              "只係斜面"
+            ],
+            "answer": 0,
+            "explain": "凸輪輪廓推隨動件，轉一圈升一次再落，輸出係往復／升降。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "傘齒輪主要改變咩？",
+            "choices": [
+              "轉軸方向（約 90°），輸出仍然係旋轉",
+              "把旋轉變成鐘擺",
+              "只係固定滑塊",
+              "把直線變成楔"
+            ],
+            "answer": 0,
+            "explain": "錐形齒輪嚙合，一軸嘅旋轉轉去大約垂直嘅另一軸。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "蝸桿轉、渦輪輸出通常係？",
+            "choices": [
+              "慢速旋轉（常可自鎖）",
+              "同蝸桿一樣快、一定冇減速",
+              "直線往復",
+              "只係左右分開"
+            ],
+            "answer": 0,
+            "explain": "蝸桿嚙合渦輪，輸出係慢速旋轉，亦常有自鎖。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "滑輪系統入面，輪旋轉之後，鉤／負載主要係？",
+            "choices": [
+              "直線升降",
+              "繞定點搖擺成鐘擺",
+              "變成楔",
+              "停住唔郁"
+            ],
+            "answer": 0,
+            "explain": "中間係滑輪＋繩，輸出係鉤／負載直線升降。"
+          }
+        ]
+      },
+      "support": {
+        "definition": "中間結構連接輸入同輸出。滑輪、凸輪、曲柄滑塊、傘齒輪、蝸桿／渦輪都係例子。",
+        "example": "凸輪：旋轉 → 輪廓 → 往復。傘齒輪：旋轉 → 錐齒 → 另一軸旋轉。",
+        "tip": "先寫低輸入運動，再寫中間件名，再寫輸出運動。",
+        "guidedHints": [
+          "凸輪轉一圈，隨動件升完會唔會落返？",
+          "傘齒輪兩邊都係旋轉，轉軸方向變唔變？",
+          "蝸桿同渦輪，輸出係快定係慢？"
+        ]
+      }
+    },
+    {
+      "id": "c4-automata",
+      "chapter": 6,
+      "nav": "6.7c 自動機械",
+      "title": "自動機械：上下、左右搖擺、前後、轉動",
+      "pill": "動畫",
+      "live": true,
+      "teach": "<p><strong>自動機械</strong>（Automata）用曲柄做輸入，中間結構把連續旋轉變成四個基礎動作。下面四個都係木製框架示意，可以暫停、重播、調慢速。</p>\n<p><strong>上下</strong>：水平軸上有偏心凸輪（圓板偏離轉軸）推垂直隨動件，導軌限制佢只可以升降。曲柄同凸輪同軸。轉一圈，頂上模型升一次再落。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=a-updown&amp;v=20261201a\" title=\"自動機械：上下（偏心凸輪與隨動件）\" loading=\"lazy\"></iframe>\n<p><strong>左右搖擺</strong>：曲柄搖桿。曲柄連續轉，連桿推搖桿（底部有支點），模型在有限位角內左右擺。輸出係搖擺，唔係成圈轉。同 <strong>6.3b</strong> 嘅曲柄搖桿同一類。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=a-rock&amp;v=20261201a\" title=\"自動機械：左右搖擺（曲柄搖桿）\" loading=\"lazy\"></iframe>\n<p><strong>前後移動</strong>：曲柄滑塊。側邊曲柄轉一圈，連桿推滑座沿導軌走一個來回。盒仔打開前面同側面，標住「前」「後」，方便睇滑座向前定係向後。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=a-forthback&amp;v=20261201a\" title=\"自動機械：前後移動（曲柄滑塊）\" loading=\"lazy\"></iframe>\n<p><strong>轉動</strong>：水平軸上嘅銷輪帶動冠齒輪，垂直軸跟住連續轉。輸入同輸出都係旋轉，但轉軸方向唔同。頂上模型同標記會跟住轉。</p>\n<iframe class=\"sim-frame tall\" src=\"assets/mech-motion/index.html?embed=a-spin&amp;v=20261201a\" title=\"自動機械：轉動（銷輪與冠齒輪）\" loading=\"lazy\"></iframe>",
+      "practice": {
+        "type": "bank",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "「上下」自動機械，中間結構主要係？",
+            "choices": [
+              "偏心凸輪＋隨動件",
+              "兩個滑輪改方向",
+              "斜面推上物體",
+              "楔把左右分開"
+            ],
+            "answer": 0,
+            "explain": "曲柄帶動偏心凸輪，凸輪推垂直隨動件，模型上下往復。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "「左右搖擺」輸出係邊種運動？",
+            "choices": [
+              "有限位角內左右搖擺，唔係成圈轉",
+              "滑座沿直線前後",
+              "垂直軸連續轉圈",
+              "只係受能、冇郁"
+            ],
+            "answer": 0,
+            "explain": "曲柄搖桿：曲柄成圈轉，搖桿只係左右擺。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "「前後移動」用咩機構，輸出點行？",
+            "choices": [
+              "曲柄滑塊，滑座沿導軌前後往復",
+              "冠齒輪改垂直軸",
+              "斜面省力向上",
+              "傘齒輪約 90°"
+            ],
+            "answer": 0,
+            "explain": "曲柄轉，連桿推滑座。盒上「前」「後」就係睇呢個來回。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "「轉動」點樣把水平軸變成垂直軸？",
+            "choices": [
+              "銷輪帶動冠齒輪",
+              "隨動件沿凸輪上下",
+              "搖桿左右擺",
+              "繩繞過一個滑輪"
+            ],
+            "answer": 0,
+            "explain": "水平軸嘅銷輪嚙合冠齒輪，垂直軸就連續轉。兩邊都係旋轉，轉軸方向唔同。"
+          }
+        ]
+      },
+      "support": {
+        "definition": "自動機械四個基礎動作：上下（偏心凸輪＋隨動件）、左右搖擺（曲柄搖桿）、前後移動（曲柄滑塊）、轉動（銷輪＋冠齒輪）。",
+        "example": "上下睇凸輪推隨動件；左右睇搖桿有限位；前後睇滑座同「前／後」；轉動睇水平軸變垂直軸。",
+        "tip": "先認輸入係咪曲柄旋轉，再認中間件，最後先講輸出運動。",
+        "guidedHints": [
+          "上下嗰個，推模型嘅係凸輪定係冠齒輪？",
+          "左右搖擺，搖桿會唔會轉足一圈？",
+          "轉動嗰個，銷輪同冠齒輪，轉軸方向同唔同？"
+        ]
+      }
+    },
+    {
+      "id": "c4-motion-quiz",
+      "chapter": 6,
+      "nav": "6.7d 認類型小測",
+      "title": "機械運動認類型",
+      "pill": "小測",
+      "live": true,
+      "teach": "<p>認類型：先分四種基本運動（直線、往復、旋轉、搖擺），再分簡單機械同中間結構嘅輸入→輸出。唔肯定可以返 <strong>6.7</strong>、<strong>6.7b</strong>、<strong>6.7c</strong> 再睇動畫。</p>\n<div class=\"tip\">每題揀一個最貼近嘅答案，再撳核對。五題都係認運動，唔係計數。</div>",
+      "practice": {
+        "type": "bank",
+        "questions": [
+          {
+            "type": "mcq",
+            "prompt": "升降機廂沿導軌垂直上下，主要屬邊種基本運動？",
+            "choices": [
+              "直線運動",
+              "旋轉運動",
+              "搖擺運動",
+              "複合凸輪運動"
+            ],
+            "answer": 0,
+            "explain": "沿導軌垂直行，方向沿一條直線，屬直線運動。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "風扇葉連續轉圈，屬邊種？",
+            "choices": [
+              "往復運動",
+              "旋轉運動",
+              "斜面運動",
+              "楔運動"
+            ],
+            "answer": 1,
+            "explain": "繞軸連續轉圈係旋轉運動。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "鐘擺左右擺，最貼近邊種？",
+            "choices": [
+              "純直線運動",
+              "搖擺運動",
+              "螺旋運動",
+              "輪軸運動"
+            ],
+            "answer": 1,
+            "explain": "繞定點在有限位角內來回擺，係搖擺運動。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "凸輪連續轉，隨動件上落，輸出運動主要係？",
+            "choices": [
+              "純旋轉",
+              "往復／升降",
+              "只改力方向無郁",
+              "只得搖擺"
+            ],
+            "answer": 1,
+            "explain": "凸輪係旋轉輸入，隨動件上落係往復／升降。"
+          },
+          {
+            "type": "mcq",
+            "prompt": "曲柄轉、連桿推滑塊來回，輸入→輸出係？",
+            "choices": [
+              "直線→旋轉",
+              "旋轉→往復",
+              "搖擺→螺旋",
+              "往復→斜面"
+            ],
+            "answer": 1,
+            "explain": "曲柄旋轉，滑塊沿直線來回，係旋轉→往復。"
+          }
+        ]
+      },
+      "support": {
+        "definition": "先叫得出直線、往復、旋轉、搖擺，再講輸入經過咩結構變成輸出。",
+        "example": "風扇葉≈旋轉；鐘擺≈搖擺；升降機沿導軌≈直線；凸輪隨動件≈往復。",
+        "tip": "題目問「主要屬邊種」就揀最貼近嘅基本運動，唔好跳去另一種機構。",
+        "guidedHints": [
+          "沿導軌行，係繞軸轉圈，定係沿直線？",
+          "連續轉圈同左右擺，邊個先係旋轉？",
+          "曲柄係輸入，滑塊來回係邊種輸出？"
         ]
       }
     },
