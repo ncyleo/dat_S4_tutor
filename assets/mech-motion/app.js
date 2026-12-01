@@ -19,7 +19,7 @@
     { id: "c-cam", group: "中間結構／複合", title: "凸輪＋隨動件", ord: "C" },
     { id: "c-crank", group: "中間結構／複合", title: "曲柄滑塊", ord: "K" },
     { id: "c-bevel", group: "中間結構／複合", title: "傘齒輪", ord: "B" },
-    { id: "c-worm", group: "中間結構／複合", title: "蝸桿／渦輪", ord: "W" },
+    { id: "c-worm", group: "中間結構／複合", title: "蝸桿／蝸輪", ord: "W" },
     { id: "a-updown", group: "自動機械／Automata", title: "上下", ord: "1" },
     { id: "a-rock", group: "自動機械／Automata", title: "左右搖擺", ord: "2" },
     { id: "a-forthback", group: "自動機械／Automata", title: "前後移動", ord: "3" },
@@ -213,18 +213,18 @@
       thumbCap: "傘齒輪示意（快龍）",
     },
     "c-worm": {
-      h2: "蝸桿／渦輪", en: "Worm & worm wheel",
+      h2: "蝸桿／蝸輪", en: "Worm & worm wheel",
       badges: [{ t: "複合", c: "comp" }, { t: "大減速", c: "rot" }],
       facts: [
         { lab: "輸入", val: "蝸桿旋轉（螺紋軸）" },
-        { lab: "中間結構", val: "蝸桿嚙合渦輪" },
-        { lab: "輸出", val: "渦輪慢速旋轉（常可自鎖）" },
+        { lab: "中間結構", val: "蝸桿嚙合蝸輪" },
+        { lab: "輸出", val: "蝸輪慢速旋轉（常可自鎖）" },
       ],
-      hint: "旋轉 → 蝸桿渦輪 → 慢速旋轉（改軸／減速）。",
+      hint: "旋轉 → 蝸桿蝸輪 → 慢速旋轉（改軸／減速）。",
       draw: "worm",
-      io: { inn: "旋轉（蝸桿）", mid: "蝸桿＋渦輪", out: "慢速旋轉" },
+      io: { inn: "旋轉（蝸桿）", mid: "蝸桿＋蝸輪", out: "慢速旋轉" },
       thumb: "assets/kuailong_mm_worm.png",
-      thumbCap: "蝸桿／渦輪示意（快龍）",
+      thumbCap: "蝸桿／蝸輪示意（快龍）",
     },
     "a-updown": {
       h2: "上下", en: "Automata: up and down",
@@ -1182,7 +1182,7 @@
     }
     ctx.restore();
     label(ctx, "蝸桿（快轉）", wx, wy - 36, "#fbbf24");
-    label(ctx, "渦輪（慢轉）", gx - 20, gy + 80, "#fb923c");
+    label(ctx, "蝸輪（慢轉）", gx - 20, gy + 80, "#fb923c");
   }
 
 
