@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中四 DAT｜機械運動互動</title>
+<script>
+(function () {
+  try {
+    if (new URLSearchParams(location.search).get("embed")) {
+      document.documentElement.classList.add("embed");
+    }
+  } catch (e) {}
+})();
+</script>
+<link rel="stylesheet" href="styles.css?v=20261201b">
+</head>
+<body>
+<header class="topbar">
+  <button type="button" class="menu-btn" id="menuBtn" aria-label="選單">選單</button>
+  <h1>中四 DAT｜機械運動互動</h1>
+  <span class="tag">試原理 · 睇方向 · 睇中間結構</span>
+</header>
+<div class="shell">
+  <nav class="nav" id="nav" aria-label="章節">
+    <div class="nav-h">目錄</div>
+    <div class="nav-body" id="navList"></div>
+  </nav>
+  <main class="main">
+    <section class="card" id="panel"></section>
+  </main>
+</div>
+<script src="app.js?v=20261201b"></script>
+</body>
+</html>

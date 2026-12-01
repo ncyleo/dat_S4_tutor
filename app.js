@@ -764,6 +764,7 @@
     html += '</div>';
 
     mid.innerHTML = html;
+    bindTallFrames(mid);
     if (lesson.live && lesson.practice) bindPractice(lesson);
     renderSupport(lesson);
 
@@ -807,14 +808,47 @@
     if (e.key === 'Escape') closeLightbox();
   });
 
+  function fitTallFrame(fr) {
+    try {
+      const doc = fr.contentDocument;
+      if (!doc || !doc.documentElement) return;
+      const h = Math.ceil(Math.max(
+        doc.documentElement.scrollHeight,
+        doc.body ? doc.body.scrollHeight : 0
+      ));
+      if (h > 120) fr.style.height = (h + 16) + 'px';
+    } catch (e) {}
+  }
+
+  function bindTallFrames(root) {
+    (root || document).querySelectorAll('iframe.sim-frame.tall').forEach(fr => {
+      const apply = () => fitTallFrame(fr);
+      fr.addEventListener('load', () => {
+        apply();
+        setTimeout(apply, 80);
+        setTimeout(apply, 400);
+      });
+    });
+  }
+
+  function refitEmbeddedSims() {
+    document.querySelectorAll('iframe.sim-frame.tall').forEach(fr => {
+      try { fr.contentWindow.dispatchEvent(new Event('resize')); } catch (e) {}
+      setTimeout(() => fitTallFrame(fr), 70);
+    });
+  }
+
   $('btnToggleLeft').addEventListener('click', () => {
     document.body.classList.toggle('hide-left');
     $('btnToggleLeft').textContent = document.body.classList.contains('hide-left') ? '顯示目錄' : '隱藏目錄';
+    refitEmbeddedSims();
   });
   $('btnToggleRight').addEventListener('click', () => {
     document.body.classList.toggle('hide-right');
     $('btnToggleRight').textContent = document.body.classList.contains('hide-right') ? '顯示支援' : '隱藏支援';
+    refitEmbeddedSims();
   });
+  window.addEventListener('resize', refitEmbeddedSims);
   $('btnReset').addEventListener('click', clearProgress);
 
   if (BANK.uiNoteZh) {
